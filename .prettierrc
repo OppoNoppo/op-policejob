@@ -1,0 +1,12 @@
+{
+	"tabWidth": 1,
+	"useTabs": true,
+	"semi": true,
+	"singleQuote": true,
+	"trailingComma": "none",
+	"quoteProps": "as-needed",
+	"pageWidth": 180,
+	"bracketSameLine": false,
+	"bracketSpacing": true,
+	"proseWrap": "preserve"
+}
